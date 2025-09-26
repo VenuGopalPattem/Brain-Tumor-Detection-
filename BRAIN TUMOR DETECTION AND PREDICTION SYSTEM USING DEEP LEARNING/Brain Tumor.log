@@ -1,0 +1,20 @@
+2025-02-07 12:16:49,500 - ERROR - FTP Permission Error: 530 user (cloudfilestorageacademic) not logged on. The account is inactive or disabled
+2025-02-07 12:19:21,979 - ERROR - FTP Permission Error: 530 user (cloudfilestorageacademic) not logged on. The account is inactive or disabled
+2025-02-07 12:19:21,981 - ERROR - FTP Connection Closed Unexpectedly: 
+2025-02-07 12:19:23,821 - ERROR - FTP Permission Error: 530 user (cloudfilestorageacademic) not logged on. The account is inactive or disabled
+2025-02-07 12:19:23,821 - ERROR - Retry Failed: 
+2025-02-07 12:22:10,326 - ERROR - FTP Permission Error (Invalid Login): 530 user (cloudfilestorageacademic) not logged on. The account is inactive or disabled
+2025-02-07 12:51:35,094 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 14:37:24,215 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 14:38:01,434 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 14:43:35,830 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 14:56:42,691 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 19:27:54,460 - ERROR - General FTP Error: name 'port' is not defined
+2025-02-07 19:43:15,679 - ERROR - FTP Error in getImages(): 
+2025-02-07 19:46:00,312 - ERROR - FTP Error in getImages(): 
+2025-02-07 19:48:25,008 - ERROR - FTP Error in getImages(): 
+2025-02-07 19:50:51,694 - ERROR - FTP Error in getImages(): 
+2025-02-07 22:07:55,646 - ERROR - FTP Error in getImages(): 
+2025-02-07 22:19:05,008 - ERROR - FTP login returned None. Possible server issue.
+2025-02-07 22:19:50,704 - ERROR - FTP login returned None. Possible server issue.
+2025-02-07 22:30:12,906 - ERROR - FTP Error in getImages(): [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1045)
